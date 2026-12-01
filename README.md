@@ -1,2 +1,3 @@
-# atividades-ic-git-2026-2
-Git Challenge - IC
+## Colaboradores
+
+- Genival da Hora: Bom semestre! Bons estudos e muito sucesso!
